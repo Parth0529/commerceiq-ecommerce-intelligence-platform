@@ -1,0 +1,23 @@
+CommerceIQ production verification | 2026-12-28 UTC
+CLI 9.25.0 installed. CLI init linked offline but plugin install failed. CLI deploy lacked a signed-in profile. Used connected Neon credentials and SQL over HTTPS for this run. The Windows launcher uses local Neon CLI authentication and defaults to Psycopg.
+
+$ npm run build
+All checks passed!
+.....................                                                    [100%]
+21 passed in 17.59s
+Build PASS | Neon config, Python compilation, lint and offline tests
+
+$ python -m pytest -q (disposable local PostgreSQL)
+23 passed in 25.92s
+
+$ npm run live -- --once
+
+  You can now view your Streamlit app in your browser.
+
+  URL: http://127.0.0.1:8503
+
+Neon Postgres PASS | 89,860 delivered | 86,960 buyers | 1,234,245,049 cents | 0 reconciliation gaps
+Neon Object Storage PASS | private uploads | 23,573 bytes matched
+Dashboard PASS | 89,860 orders | R$ 12.34M | PostgreSQL + Object Storage
+Browser download PASS | CommerceIQ.xlsx byte-for-byte match
+  Stopping...

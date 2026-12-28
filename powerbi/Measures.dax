@@ -1,0 +1,16 @@
+DEFINE
+    MEASURE 'Sales'[Delivered GMV] = DIVIDE(SUM(Sales[ValueCents]), 100)
+    MEASURE 'Sales'[Freight] = DIVIDE(SUM(Sales[FreightCents]), 100)
+    MEASURE 'Sales'[Delivered orders] = SUM(Sales[Orders])
+    MEASURE 'Sales'[Items delivered] = SUM(Sales[Units])
+    MEASURE 'Sales'[Mean basket] = DIVIDE([Delivered GMV], [Delivered orders])
+    MEASURE 'Sales'[Items per basket] = DIVIDE([Items delivered], [Delivered orders])
+    MEASURE 'Sales'[Freight to GMV] = DIVIDE([Freight], [Delivered GMV])
+    MEASURE 'Sales'[Timed deliveries] = SUM(Sales[Timed])
+    MEASURE 'Sales'[Late orders] = SUM(Sales[Late])
+    MEASURE 'Sales'[On time] = DIVIDE([Timed deliveries] - [Late orders], [Timed deliveries])
+    MEASURE 'Sales'[Mean review] = DIVIDE(SUM(Sales[StarSum]), SUM(Sales[Rated]))
+    MEASURE 'Sales'[Rated share] = DIVIDE(SUM(Sales[Rated]), [Delivered orders])
+EVALUATE
+    SUMMARIZECOLUMNS(Sales[Month], "Value", [Delivered GMV], "Delivery rate", [On time])
+ORDER BY Sales[Month]

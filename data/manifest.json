@@ -1,0 +1,29 @@
+{
+  "source": "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+  "version": 2,
+  "license": "CC BY-NC-SA 4.0",
+  "source_rows": {
+    "orders": 99441,
+    "customers": 99441,
+    "products": 32951,
+    "sellers": 3095,
+    "translation": 71,
+    "order_items": 112650,
+    "order_payments": 103886,
+    "order_reviews": 99224
+  },
+  "files": {
+    "orders.parquet": {
+      "rows": 99441,
+      "sha256": "d9174223cc24b942cfd597e53cbee6925c9e9543d0a1cddbc96b72d59cb34198"
+    },
+    "items.parquet": {
+      "rows": 112650,
+      "sha256": "adc16ef605d364e3712e91e7015d53f12fa96ffb1422179548f8c3526228cf4c"
+    },
+    "payments.parquet": {
+      "rows": 103886,
+      "sha256": "bf12c994cf1f047a90442328975e33b6e1bda50d358241c7f93227f79bea6265"
+    }
+  }
+}

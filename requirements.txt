@@ -1,0 +1,9 @@
+streamlit==1.51.0
+pandas==2.2.3
+numpy==2.3.5
+pyarrow==21.0.0
+plotly==6.5.0
+psycopg[binary]>=3.2,<4
+boto3>=1.36,<2
+python-dotenv>=1.0,<2
+requests>=2.32,<3

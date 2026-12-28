@@ -1,0 +1,15 @@
+*
+!app.py
+!requirements.txt
+!commerceiq/
+!commerceiq/*.py
+!data/
+!data/*.parquet
+!data/manifest.json
+!.streamlit/
+!.streamlit/config.toml
+!reports/
+!reports/CommerceIQ.xlsx
+!sql/
+!sql/*.sql
+!ATTRIBUTION.md

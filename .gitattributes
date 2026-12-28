@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.cmd text eol=crlf
+*.parquet binary
+*.xlsx binary
+*.png binary
+OPEN_DASHBOARD.html linguist-generated=true
+powerbi/** linguist-generated=true
